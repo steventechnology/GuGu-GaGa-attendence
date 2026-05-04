@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Microsoft JhengHei", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-lg bg-[#0F172A] leading-normal;
+  }
+  
+  /* Apply serif font to specific English-heavy or stylish elements */
+  .font-en {
+    font-family: var(--font-serif);
+    @apply tracking-tighter;
+  }
+}
